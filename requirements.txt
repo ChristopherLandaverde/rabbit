@@ -14,7 +14,7 @@ pydantic==2.14.1
 pydantic-settings==2.16.0
 
 # File format support
-pyarrow==14.0.1  # For Parquet support
+pyarrow==26.0.1  # For Parquet support
 openpyxl==3.1.2  # For Excel support
 
 # HTTP client for external API calls
